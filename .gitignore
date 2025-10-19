@@ -1,1 +1,94 @@
+# ============================================================================
+# GIT IGNORE RULES
+# ============================================================================
+# Description:
+# Specifies files and directories that should not be tracked by Git.
+# Includes logs, credentials, cache, and temporary files.
+#
+# [DEPLOYMENT COMMENT]: Add deployment artifacts (.terraform/, dist/, build/)
+# [TESTING COMMENT]: Add test outputs (.pytest_cache/, htmlcov/, .coverage)
+# ============================================================================
+
+# Environment Variables (Contains Secrets)
 .env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# [DEPLOYMENT COMMENT]: Add deployment logs
+# deployment-logs/
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# [TESTING COMMENT]: Add test outputs
+# test-results/
+# test-reports/
+
+# Monitoring
+mlruns/
+.mlflow/
+
+# [MONITORING COMMENT]: Add monitoring data
+# prometheus-data/
+# grafana-data/
+
+# DVC
+.dvc/cache/
+.dvc/tmp/
+
+# [SECURITY COMMENT]: Add security files
+# secrets/
+# *.pem
+# *.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp

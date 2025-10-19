@@ -1,0 +1,3 @@
+# ERROR LOG FILE (dev only)
+# Entries here are created for exceptions and failures
+# [DEPLOYMENT]: Track critical errors, send to alerting service, monitor failures

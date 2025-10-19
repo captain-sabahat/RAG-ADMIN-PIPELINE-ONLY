@@ -1,0 +1,32 @@
+# ============================================================================
+# dev.yaml - Main config for development phase of RAG Admin Pipeline
+# ============================================================================
+environment: development
+debug: true
+api_host: "0.0.0.0"
+api_port: 8000
+
+# [DEPLOYMENT]: Add structured logging, async toggles, monitoring endpoints
+# [PRODUCTION]: Split config by environment, encrypt sensitive values
+
+ingestion:
+  batch_size: 5
+  file_types: ["pdf", "image", "json", "web"]
+
+preprocessing:
+  cleaner: "text_cleaner"
+  normalizer: "normalizer"
+  validator: "validator"
+
+chunking:
+  strategy: "recursive_chunker"
+  chunk_size: 500
+  overlap: 50
+
+embeddings:
+  provider: "openai"
+  model: "text-embedding-3-large"
+
+vectordb:
+  provider: "qdrant"
+  collection: "rag_embeddings"

@@ -1,0 +1,32 @@
+# ============================================================================
+# pipeline_config.yaml - Pipeline node configurations
+# ============================================================================
+ingestion:
+  pdf_parser:
+    parser: "PyPDF2"
+  image_parser: {}
+  json_parser: {}
+  web_scraper: {}
+
+preprocessing:
+  text_cleaner: {}
+  normalizer: {}
+  validator: {}
+
+chunking:
+  recursive_chunker: {}
+  semantic_chunker: {}
+  token_chunker: {}
+
+embeddings:
+  openai:
+    model_name: "text-embedding-3-large"
+  huggingface:
+    model_name: "all-MiniLM-L6-v2"
+
+vectordb:
+  qdrant:
+    host: "localhost"
+    port: 6333
+    collection_name: "rag_embeddings"
+  pinecone: {}
