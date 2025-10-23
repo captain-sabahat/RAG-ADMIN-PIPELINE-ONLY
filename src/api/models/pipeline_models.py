@@ -1,5 +1,5 @@
 """
-pipeline_models.py
+pipeline_models.py >>> Pipeline execution models
 ------------------
 Defines request/response Pydantic models for pipeline API.
 [DEPLOYMENT]: Add validation, error schemas.

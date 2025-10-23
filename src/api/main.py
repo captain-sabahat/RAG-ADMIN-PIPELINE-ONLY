@@ -1,5 +1,5 @@
 """
-main.py
+main.py >>> FastAPI app with async lifespan
 -------
 Development FastAPI application entrypoint - exposes a basic endpoint for pipeline execution.
 [DEPLOYMENT]: Add authentication, health checks, monitoring middleware, and error handling.

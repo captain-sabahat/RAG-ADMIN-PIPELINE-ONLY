@@ -1,5 +1,5 @@
 """
-huggingface_embeddings.py
+huggingface_embeddings.py >>> HuggingFace models (async)
 -------------------------
 Generates embeddings from a local HuggingFace transformer model.
 [DEPLOYMENT]: Batch, async, GPU support.

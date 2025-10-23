@@ -1,5 +1,5 @@
 """
-config_loader.py
+config_loader.py >>> Async config loading with caching
 ----------------
 Loads YAML configuration for pipeline and tools.
 [DEPLOYMENT]: Add support for environment overlays, error checking.

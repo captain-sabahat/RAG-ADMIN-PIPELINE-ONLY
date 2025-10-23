@@ -1,0 +1,9 @@
+# Dev services
+# Services:
+#│   # - FastAPI (local)
+#│   # - Qdrant (local)
+#│   # - Postgres (local)
+#│   # - VictoriaMetrics (local)
+#│   # - Netdata agents
+#│   # - Langfuse (local)
+#│   # - MLflow (local)

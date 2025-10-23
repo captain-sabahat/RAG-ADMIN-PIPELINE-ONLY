@@ -1,5 +1,5 @@
 """
-types.py
+types.py >>> Type definitions & enums
 --------
 Type aliases and enums for pipeline components.
 [DEPLOYMENT]: Add advanced enums, response codes.

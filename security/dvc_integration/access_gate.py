@@ -1,0 +1,1 @@
+# Async pre-ingestion auth gate

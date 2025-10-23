@@ -1,5 +1,5 @@
 """
-logger.py
+logger.py >>> Structured async logging
 ---------
 Development logger: simple stdout print.
 [DEPLOYMENT]: Use structlog/loguru, integrate with monitoring.

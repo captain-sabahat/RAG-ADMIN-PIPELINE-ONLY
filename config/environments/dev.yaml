@@ -1,4 +1,6 @@
 # ============================================================================
+# Environment configs
+# Development (all monitoring enabled)
 # dev.yaml - Main config for development phase of RAG Admin Pipeline
 # ============================================================================
 environment: development

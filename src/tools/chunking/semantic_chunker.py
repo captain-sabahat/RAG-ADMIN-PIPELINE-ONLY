@@ -1,5 +1,5 @@
 """
-semantic_chunker.py
+semantic_chunker.py >>> Sentence-transformers / LlamaIndex (async)
 -------------------
 Splits input text into sentences (semantic units).
 [DEPLOYMENT]: Use sentence-transformers or NLTK for splitting.

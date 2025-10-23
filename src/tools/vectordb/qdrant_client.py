@@ -1,5 +1,5 @@
 """
-qdrant_client.py
+qdrant_client.py >>> Qdrant (async with connection pooling)
 ----------------
 Qdrant vector database client for inserting and searching vectors.
 [DEPLOYMENT]: Use connection pool, error handling, batch upserts.

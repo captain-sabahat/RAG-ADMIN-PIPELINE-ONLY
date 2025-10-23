@@ -1,5 +1,5 @@
 """
-recursive_chunker.py
+recursive_chunker.py >>> LangChain / Semantic / Custom (async)
 --------------------
 Chunks text into fixed-length overlapping chunks for embedding.
 [DEPLOYMENT]: Use langchain/semantic chunker, make async.

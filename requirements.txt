@@ -1,6 +1,8 @@
 # ============================================================================
 # PYTHON DEPENDENCIES - DEVELOPMENT PHASE
 # ============================================================================
+# Dependency lock files
+
 # Description:
 # Core dependencies needed for development and experimentation.
 # Includes LangChain, FastAPI, vector DB clients, and basic utilities.

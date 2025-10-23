@@ -1,0 +1,1 @@
+# Redis-based embedding cache (optional)

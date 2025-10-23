@@ -1,0 +1,5 @@
+# Standalone monitoring stack
+#│   # Services:
+#│   # - VictoriaMetrics (2GB RAM, 1 vCPU)
+#│   # - Langfuse (2GB RAM, 1 vCPU)
+#│   # - Netdata Parent (aggregator)

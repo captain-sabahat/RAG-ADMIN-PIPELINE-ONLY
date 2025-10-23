@@ -1,5 +1,5 @@
 """
-web_scraper.py
+web_scraper.py >>> BeautifulSoup / Playwright (async)
 --------------
 Fetches content from a URL. Dev: basic requests.get.
 [DEPLOYMENT]: Add Playwright/selenium for JS sites, retries, async.

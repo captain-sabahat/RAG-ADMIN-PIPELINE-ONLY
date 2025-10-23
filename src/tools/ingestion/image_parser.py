@@ -1,5 +1,5 @@
 """
-image_parser.py
+image_parser.py >>> PIL / Tesseract / GPT-4V (async)
 ---------------
 Development-phase tool: extracts text from simple images using PIL (no OCR).
 [DEPLOYMENT]: Use pytesseract or GPT-4 Vision for proper OCR.

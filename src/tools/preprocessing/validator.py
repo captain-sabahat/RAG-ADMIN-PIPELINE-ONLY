@@ -1,5 +1,5 @@
 """
-validator.py
+validator.py >>> Async data quality validation
 ------------
 Simple presence/length validation for preprocessed data.
 [DEPLOYMENT]: Add schema-driven checks.

@@ -1,5 +1,5 @@
 """
-openai_embeddings.py
+openai_embeddings.py >>> OpenAI (async with batching)
 --------------------
 Sends text to OpenAI's embedding endpoint, returns embedding vectors.
 [DEPLOYMENT]: Batch requests, async support, cost logging.

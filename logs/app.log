@@ -1,3 +1,4 @@
 # LOG FILE (dev only)
 # Entries here are created by src/core/logger.py
 # [DEPLOYMENT]: Use structured log, rotate files, monitor logs
+# Application logs

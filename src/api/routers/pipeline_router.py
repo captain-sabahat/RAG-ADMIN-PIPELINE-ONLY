@@ -1,5 +1,5 @@
 """
-pipeline_router.py
+pipeline_router.py >>> Async pipeline execution endpoints
 ------------------
 POST endpoint to execute pre-RAG pipeline on uploaded files.
 [DEPLOYMENT]: Add async, file uploads, structured response, authentication.

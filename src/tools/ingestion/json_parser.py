@@ -1,5 +1,5 @@
 """
-json_parser.py
+json_parser.py >>> Standard JSON / JSON-LD (async)
 --------------
 Parses and validates JSON files for ingestion.
 [DEPLOYMENT]: Add streaming large-JSON, error recovery.

@@ -1,5 +1,5 @@
 """
-token_chunker.py
+token_chunker.py >>> TikToken / HF Tokenizers (async)
 ----------------
 Token-based chunking for embedding model limits.
 [DEPLOYMENT]: Use TikToken/HF tokenizer real implementation.

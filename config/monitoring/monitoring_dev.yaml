@@ -1,0 +1,6 @@
+# Dev: All monitoring enabled
+#│   │   # - VictoriaMetrics (verbose)
+#│   │   # - Netdata (all agents)
+#│   │   # - Langfuse (detailed tracing)
+#│   │   # - MLflow (full logging)
+#│   │   # - OpenTelemetry (100% sampling)

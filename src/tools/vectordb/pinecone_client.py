@@ -1,5 +1,5 @@
 """
-pinecone_client.py
+pinecone_client.py >>> Pinecone (async)
 ------------------
 Pinecone vector database client (template).
 [DEPLOYMENT]: Implement real client, batches, retries.

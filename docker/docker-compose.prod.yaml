@@ -1,0 +1,10 @@
+# Production services (cost-optimized)
+# Services:
+#│   # - FastAPI (replicas: 2, resource limits)
+#│   # - Monitoring Stack (single t3.small):
+#│   # - VictoriaMetrics
+#│   # - Langfuse
+#│   # - Netdata agents (distributed)
+#│   # - MLflow (async only, t3.large)
+#│   # - Postgres (db.m5.large)
+#│   # - Qdrant (managed or self-hosted)

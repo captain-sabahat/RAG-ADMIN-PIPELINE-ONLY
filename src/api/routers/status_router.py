@@ -1,0 +1,1 @@
+# Fast health check endpoints

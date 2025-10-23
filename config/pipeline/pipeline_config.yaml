@@ -1,4 +1,6 @@
 # ============================================================================
+# Pipeline configs
+# Base pipeline settings
 # pipeline_config.yaml - Pipeline node configurations
 # ============================================================================
 ingestion:

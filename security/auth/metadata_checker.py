@@ -1,0 +1,1 @@
+# Async frontend metadata parsing

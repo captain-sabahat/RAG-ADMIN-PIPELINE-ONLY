@@ -1,5 +1,5 @@
 """
-pdf_parser.py
+pdf_parser.py >>> PyPDF2 / LlamaParse / Unstructured (async)
 -------------
 Development-phase implementation of a simple PDF parser tool.
 [DEPLOYMENT COMMENT]: Replace PyPDF2 with enterprise parser, add async.

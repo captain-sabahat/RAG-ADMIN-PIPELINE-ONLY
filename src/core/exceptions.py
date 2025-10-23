@@ -1,5 +1,5 @@
 """
-exceptions.py
+exceptions.py >>> Custom exception classes
 -------------
 Custom exceptions for pipeline, useful for future error handling.
 [DEPLOYMENT]: Categorize exceptions, error codes.

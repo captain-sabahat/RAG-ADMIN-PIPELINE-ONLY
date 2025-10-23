@@ -1,0 +1,6 @@
+# Prod: Optimized monitoring
+#│       # - VictoriaMetrics (10x compression enabled)
+#│       # - Netdata (real-time only)
+#│       # - Langfuse (async tracing)
+#│       # - MLflow (selective async logging)
+#│       # - OpenTelemetry (10% sampling)
