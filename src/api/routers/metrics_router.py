@@ -1,1 +1,0 @@
-# VictoriaMetrics-compatible endpoint

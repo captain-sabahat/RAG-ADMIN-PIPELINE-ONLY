@@ -1,1 +1,14 @@
 # DVC configuration file
+
+''' 
+Purpose: Data version control for security & rollback
+
+Features:
+
+1.Tracks all ingested data versions
+
+2.Enables rollback to any checkpoint
+
+3.Integrates with audit logging
+
+'''
